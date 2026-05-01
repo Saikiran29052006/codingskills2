@@ -1,3 +1,4 @@
+
 # Algorithm Visualizer
 
 An interactive web application for visualizing and comparing different algorithms. This full-stack application allows users to see how algorithms work step-by-step with real-time animations and performance comparisons.
@@ -227,3 +228,5 @@ For issues, questions, or suggestions, please open an issue in the repository or
 - Algorithm implementations based on classic CS textbooks
 - Visualization techniques inspired by popular algorithm visualizers
 - UI design using Tailwind CSS and modern React patterns
+
+
